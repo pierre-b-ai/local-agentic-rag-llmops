@@ -1,0 +1,30 @@
+Shift Log
+IND-04-07 | ISSUED | FICTIONAL TRAINING RECORD
+
+Section 1
+Handover context / Operator handover | IND-04-07-R001
+C-404 - air compressor; service: instrument air supply.
+
+Shift handover for C-404: the team observed temperature increases during sustained loading. The shift record does not establish the final fault classification.
+
+A shift record may report that the temperature rose later in a long operating interval rather than immediately after startup. The timing is useful evidence about thermal behavior. The handover should preserve that observation without turning it into an unsupported assertion about a particular cooling component.
+
+Field record IND-04-07-R001: discharge temperature 99.34 deg C; reference 93.96 deg C; load 85 percent. Reference check required.
+
+Handover entries preserve observations without assigning final causation.
+
+Section 2
+Open observations / Condensate | IND-04-07-R002
+C-404 - air compressor; service: instrument air supply.
+
+Water separation varies with air temperature and humidity. A change in drain activity is not necessarily evidence of increased mechanical wear.
+
+Field record IND-04-07-R002: discharge temperature 117.53 deg C; reference 119.59 deg C; load 61 percent. Reference agreement recorded.
+
+Section 3
+Incoming shift questions / Control state | IND-04-07-R003
+C-404 - air compressor; service: instrument air supply.
+
+Unloaded operation can involve a running motor with little useful air delivery. Motor running hours and loaded hours are different exposure measures.
+
+Field record IND-04-07-R003: discharge temperature 88.19 deg C; reference 84.92 deg C; load 81 percent. Reference agreement recorded.

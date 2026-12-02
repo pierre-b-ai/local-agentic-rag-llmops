@@ -1,0 +1,14 @@
+Superseded Specification
+IND-01-02 | SUPERSEDED | FICTIONAL TRAINING RECORD
+
+Section 1
+Archive provenance / Archive interpretation | IND-01-02-R001
+P-101 - centrifugal pump; service: cooling water recirculation.
+
+Revision B listed maximum bearing vibration for P-101 as 5.6 mm/s. This revision is superseded and must not be used as the current acceptance criterion.
+
+The former vibration criterion reflects an earlier engineering baseline. Historical maintenance reports may remain valid accounts of observations made at that time, even though their acceptance criteria have since been withdrawn. When comparing two periods, separate changes in equipment condition from changes in the applicable document revision.
+
+Field record IND-01-02-R001: bearing vibration 4.15 mm/s; reference 3.89 mm/s; load 52 percent. Reference check required.
+
+Archive copy retained for historical comparisons only.

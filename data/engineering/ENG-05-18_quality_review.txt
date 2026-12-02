@@ -1,0 +1,15 @@
+Instrument Mount - Quality Review
+
+Document ENG-05-18 | Site E | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the instrument mount at Site E under reference ENG-05. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+Quality review checks that modal report and vibration test is complete, identifiers match and superseded documents are not used as active requirements.
+
+Record handling
+Use document identifier ENG-05-18 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The systems engineer is the designated contact.
+
+Related records
+Current specification: ENG-05-01. Response procedure: ENG-05-04. Incident reference: ENG-05-03. Verification record: ENG-05-05.

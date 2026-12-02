@@ -1,0 +1,30 @@
+Shift Log
+IND-06-07 | ISSUED | FICTIONAL TRAINING RECORD
+
+Section 1
+Handover context / Handover of abnormal heating | IND-06-07-R001
+M-606 - induction motor; service: mixing line drive.
+
+The operator may report a temperature rise while the mixing process appears unchanged. This observation is useful because it defines a comparison interval, not because it proves a cooling fault. Subsequent electrical and mechanical findings should be added as separate evidence.
+
+Field record IND-06-07-R001: winding temperature 80.95 deg C; reference 78.18 deg C; load 56 percent. Reference agreement recorded.
+
+Handover entries preserve observations without assigning final causation.
+
+Section 2
+Open observations / Insulation evidence | IND-06-07-R002
+M-606 - induction motor; service: mixing line drive.
+
+An insulation resistance observation depends on temperature and moisture conditions. It is not directly comparable with an earlier result recorded under different environmental conditions.
+
+Field record IND-06-07-R002: winding temperature 112.24 deg C; reference 114.71 deg C; load 85 percent. Reference agreement recorded.
+
+Section 3
+Incoming shift questions / Driven machine | IND-06-07-R003
+M-606 - induction motor; service: mixing line drive.
+
+Shift handover for M-606: the team observed temperature rises without corresponding load increase. The shift record does not establish the final fault classification.
+
+A mixing process can impose intermittent torque peaks when material properties change. Mechanical process data help separate motor-origin problems from load-origin problems.
+
+Field record IND-06-07-R003: winding temperature 129.61 deg C; reference 135.41 deg C; load 91 percent. Reference check required.

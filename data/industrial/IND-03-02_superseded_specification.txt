@@ -1,0 +1,14 @@
+Superseded Specification
+IND-03-02 | SUPERSEDED | FICTIONAL TRAINING RECORD
+
+Section 1
+Archive provenance / Earlier hydraulic basis | IND-03-02-R001
+H-303 - plate heat exchanger; service: closed-loop cooling.
+
+Revision B listed maximum differential pressure for H-303 as 75 kPa. This revision is superseded and must not be used as the current acceptance criterion.
+
+An archived differential-pressure limit belongs to the earlier configuration issue. Maintenance observations from that period may still be useful when assessing changes in resistance, provided the hydraulic conditions are comparable. The archive does not authorize applying the withdrawn value to a current acceptance assessment.
+
+Field record IND-03-02-R001: differential pressure 47.6 kPa; reference 46.06 kPa; load 56 percent. Reference agreement recorded.
+
+Archive copy retained for historical comparisons only.

@@ -1,0 +1,15 @@
+Framework Agreement - Lessons Learned
+
+Document PRO-04-14 | Site D | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the framework agreement at Site D under reference PRO-04. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+The review of unconfirmed renewal highlighted the importance of distinguishing draft and issued records. Future teams should preserve agreement register and approval record and avoid unsupported conclusions.
+
+Record handling
+Use document identifier PRO-04-14 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The commercial lead is the designated contact.
+
+Related records
+Current specification: PRO-04-01. Response procedure: PRO-04-04. Incident reference: PRO-04-03. Verification record: PRO-04-05.

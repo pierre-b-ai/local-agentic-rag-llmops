@@ -1,0 +1,15 @@
+Change Control - Quality Review
+
+Document REG-05-18 | Site E | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the change control at Site E under reference REG-05. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+Quality review checks that deviation record and approval trail is complete, identifiers match and superseded documents are not used as active requirements.
+
+Record handling
+Use document identifier REG-05-18 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The change coordinator is the designated contact.
+
+Related records
+Current specification: REG-05-01. Response procedure: REG-05-04. Incident reference: REG-05-03. Verification record: REG-05-05.

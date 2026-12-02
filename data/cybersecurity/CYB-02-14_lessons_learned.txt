@@ -1,0 +1,15 @@
+Endpoint Fleet - Lessons Learned
+
+Document CYB-02-14 | Site B | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the endpoint fleet at Site B under reference CYB-02. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+The review of unexpected process execution highlighted the importance of distinguishing draft and issued records. Future teams should preserve endpoint telemetry and incident ticket and avoid unsupported conclusions.
+
+Record handling
+Use document identifier CYB-02-14 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The SOC analyst is the designated contact.
+
+Related records
+Current specification: CYB-02-01. Response procedure: CYB-02-04. Incident reference: CYB-02-03. Verification record: CYB-02-05.

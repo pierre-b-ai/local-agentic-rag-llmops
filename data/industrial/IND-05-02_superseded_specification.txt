@@ -1,0 +1,14 @@
+Superseded Specification
+IND-05-02 | SUPERSEDED | FICTIONAL TRAINING RECORD
+
+Section 1
+Archive provenance / Archived operating envelope | IND-05-02-R001
+F-505 - bag filter; service: dust extraction.
+
+Revision B listed maximum differential pressure for F-505 as 1600 Pa. This revision is superseded and must not be used as the current acceptance criterion.
+
+The withdrawn pressure-loss criterion is retained to interpret older inspection reports. An old report can describe the condition of the bags under its original operating basis, even where the current criterion differs. The archive must not be used to infer a new permissible pressure drop.
+
+Field record IND-05-02-R001: differential pressure 1366.8 Pa; reference 1280.8 Pa; load 71 percent. Reference check required.
+
+Archive copy retained for historical comparisons only.

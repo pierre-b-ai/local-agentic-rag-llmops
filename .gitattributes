@@ -1,0 +1,6 @@
+# FR : Préserve les octets des corpus et évaluations sur toutes les plateformes.
+# EN : Preserve corpus and evaluation bytes across platforms.
+data/** -text
+evals/** -text
+*.pdf binary
+*.ico binary

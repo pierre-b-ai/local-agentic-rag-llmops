@@ -1,0 +1,30 @@
+Shift Log
+IND-02-07 | ISSUED | FICTIONAL TRAINING RECORD
+
+Section 1
+Handover context / Operator report | IND-02-07-R001
+G-202 - reduction gearbox; service: conveyor drive.
+
+A shift report may describe irregular mechanical sound while the conveyor changes duty. The observation can help identify the interval to examine in the drive history, but its qualitative wording does not establish a bearing diagnosis. Later findings should not be substituted into the original handover.
+
+Field record IND-02-07-R001: oil temperature 75.75 deg C; reference 73.88 deg C; load 68 percent. Reference agreement recorded.
+
+Handover entries preserve observations without assigning final causation.
+
+Section 2
+Open observations / Sampling history | IND-02-07-R002
+G-202 - reduction gearbox; service: conveyor drive.
+
+Shift handover for G-202: the team observed metallic particles in the return oil. The shift record does not establish the final fault classification.
+
+An oil sample taken immediately after refill may dilute debris accumulated during the previous operating interval. The maintenance chronology matters when interpreting a falling particle concentration.
+
+Field record IND-02-07-R002: oil temperature 77.76 deg C; reference 80.63 deg C; load 42 percent. Reference agreement recorded.
+
+Section 3
+Incoming shift questions / Load reversal | IND-02-07-R003
+G-202 - reduction gearbox; service: conveyor drive.
+
+Intermittent conveyor loading produces torque transients that may be absent from averaged drive power. The event duration and direction of torque are relevant to a gearbox investigation.
+
+Field record IND-02-07-R003: oil temperature 89.83 deg C; reference 94.58 deg C; load 45 percent. Reference check required.

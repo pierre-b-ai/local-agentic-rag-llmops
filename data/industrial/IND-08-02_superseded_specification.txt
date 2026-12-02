@@ -1,0 +1,14 @@
+Superseded Specification
+IND-08-02 | SUPERSEDED | FICTIONAL TRAINING RECORD
+
+Section 1
+Archive provenance / Historical hydraulic basis | IND-08-02-R001
+T-808 - hydraulic power unit; service: press actuation.
+
+Revision B listed maximum return oil temperature for T-808 as 70 deg C. This revision is superseded and must not be used as the current acceptance criterion.
+
+Older reports may quote a withdrawn return-temperature requirement while preserving useful observations of actuator behavior. The measurement history should be retained independently of the former acceptance decision. The current controlled criterion takes precedence over the archived value.
+
+Field record IND-08-02-R001: return oil temperature 57.16 deg C; reference 53.6 deg C; load 78 percent. Reference check required.
+
+Archive copy retained for historical comparisons only.

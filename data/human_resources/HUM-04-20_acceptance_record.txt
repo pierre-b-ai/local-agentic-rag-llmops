@@ -1,0 +1,15 @@
+Recruitment Pipeline - Acceptance Record
+
+Document HUM-04-20 | Site D | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the recruitment pipeline at Site D under reference HUM-04. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+Acceptance of the evidence package requires a documented decision by the recruitment coordinator. Consult HUM-04-05 for the actual outcome of case HUM-04-CASE-27; no separate result is asserted here.
+
+Record handling
+Use document identifier HUM-04-20 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The recruitment coordinator is the designated contact.
+
+Related records
+Current specification: HUM-04-01. Response procedure: HUM-04-04. Incident reference: HUM-04-03. Verification record: HUM-04-05.

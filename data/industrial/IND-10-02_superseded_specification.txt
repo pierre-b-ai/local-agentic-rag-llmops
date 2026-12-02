@@ -1,0 +1,14 @@
+Superseded Specification
+IND-10-02 | SUPERSEDED | FICTIONAL TRAINING RECORD
+
+Section 1
+Archive provenance / Historical datum and criterion | IND-10-02-R001
+B-010 - water storage tank; service: buffer storage.
+
+Revision B listed maximum level deviation for B-010 as 35 mm. This revision is superseded and must not be used as the current acceptance criterion.
+
+An archived level-deviation limit belongs to the withdrawn configuration issue. The underlying observations may remain useful if their measurement datum and instrument arrangement are known. The earlier acceptance value does not govern a new assessment of the current configuration.
+
+Field record IND-10-02-R001: level deviation 20.67 mm; reference 19.96 mm; load 51 percent. Reference agreement recorded.
+
+Archive copy retained for historical comparisons only.

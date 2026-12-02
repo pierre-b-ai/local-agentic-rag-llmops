@@ -1,0 +1,30 @@
+Shift Log
+IND-01-07 | ISSUED | FICTIONAL TRAINING RECORD
+
+Section 1
+Handover context / Shift communication | IND-01-07-R001
+P-101 - centrifugal pump; service: cooling water recirculation.
+
+Shift handover for P-101: the team observed intermittent gravel-like noise at high demand. The shift record does not establish the final fault classification.
+
+The outgoing operator may describe a sound using a qualitative term rather than a measured acoustic quantity. That description should be retained in the handover, with its location and operating context, instead of being silently converted into a fault classification. The incoming team can then compare the original observation with subsequent evidence.
+
+Field record IND-01-07-R001: bearing vibration 3.26 mm/s; reference 3.35 mm/s; load 75 percent. Reference agreement recorded.
+
+Handover entries preserve observations without assigning final causation.
+
+Section 2
+Open observations / Operating envelope | IND-01-07-R002
+P-101 - centrifugal pump; service: cooling water recirculation.
+
+A throttled discharge and an unrestricted discharge impose different operating points on the pump curve. Neither valve position alone nor motor current establishes actual flow.
+
+Field record IND-01-07-R002: bearing vibration 5.3 mm/s; reference 5.38 mm/s; load 68 percent. Reference agreement recorded.
+
+Section 3
+Incoming shift questions / System interaction | IND-01-07-R003
+P-101 - centrifugal pump; service: cooling water recirculation.
+
+A shared cooling header can redistribute flow when a parallel branch is isolated. A change in the local pump observation may consequently originate outside the pump assembly.
+
+Field record IND-01-07-R003: bearing vibration 3.11 mm/s; reference 2.88 mm/s; load 42 percent. Reference check required.

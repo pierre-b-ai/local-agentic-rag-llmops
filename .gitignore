@@ -1,0 +1,25 @@
+# FR : Dépendances et artefacts locaux régénérables.
+# EN : Local dependencies and regenerable artifacts.
+venv-agentic-rag/
+.venv/
+venv/
+node_modules/
+.next/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+.pytest_cache/
+.ruff_cache/
+coverage/
+*.log
+*.tmp
+.DS_Store
+.idea/
+.vscode/
+.env*
+!.env.example
+*.pem
+*.key
+# FR : Sauvegardes et rapports privés de consolidation.
+# EN : Private consolidation backups and reports.
+.audit-v0/

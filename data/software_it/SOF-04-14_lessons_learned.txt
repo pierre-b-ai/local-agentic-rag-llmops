@@ -1,0 +1,15 @@
+Release Pipeline - Lessons Learned
+
+Document SOF-04-14 | Site D | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the release pipeline at Site D under reference SOF-04. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+The review of failed deployment highlighted the importance of distinguishing draft and issued records. Future teams should preserve deployment log and artifact manifest and avoid unsupported conclusions.
+
+Record handling
+Use document identifier SOF-04-14 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The release engineer is the designated contact.
+
+Related records
+Current specification: SOF-04-01. Response procedure: SOF-04-04. Incident reference: SOF-04-03. Verification record: SOF-04-05.

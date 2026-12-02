@@ -1,0 +1,15 @@
+Job Scheduler - Lessons Learned
+
+Document SOF-02-14 | Site B | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the job scheduler at Site B under reference SOF-02. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+The review of queue backlog highlighted the importance of distinguishing draft and issued records. Future teams should preserve queue metrics and worker logs and avoid unsupported conclusions.
+
+Record handling
+Use document identifier SOF-02-14 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The platform engineer is the designated contact.
+
+Related records
+Current specification: SOF-02-01. Response procedure: SOF-02-04. Incident reference: SOF-02-03. Verification record: SOF-02-05.

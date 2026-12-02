@@ -1,0 +1,14 @@
+Superseded Specification
+IND-04-02 | SUPERSEDED | FICTIONAL TRAINING RECORD
+
+Section 1
+Archive provenance / Prior acceptance basis | IND-04-02-R001
+C-404 - air compressor; service: instrument air supply.
+
+Revision B listed maximum discharge temperature for C-404 as 112 deg C. This revision is superseded and must not be used as the current acceptance criterion.
+
+Historical reports may quote the withdrawn temperature criterion while describing otherwise useful operating observations. Their readings should retain the associated document revision and operating state. A historical pass assessment cannot be transferred directly into the current configuration baseline.
+
+Field record IND-04-02-R001: discharge temperature 105.25 deg C; reference 111 deg C; load 48 percent. Reference check required.
+
+Archive copy retained for historical comparisons only.

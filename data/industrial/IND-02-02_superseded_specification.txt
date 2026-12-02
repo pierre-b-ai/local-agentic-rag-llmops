@@ -1,0 +1,14 @@
+Superseded Specification
+IND-02-02 | SUPERSEDED | FICTIONAL TRAINING RECORD
+
+Section 1
+Archive provenance / Historical records | IND-02-02-R001
+G-202 - reduction gearbox; service: conveyor drive.
+
+Revision B listed maximum oil temperature for G-202 as 90 deg C. This revision is superseded and must not be used as the current acceptance criterion.
+
+An older temperature requirement may appear in a maintenance report created before the current configuration was issued. Such a report can establish what was recorded at the time but cannot by itself establish the present contractual acceptance criterion. The archive preserves the earlier basis without reinstating it.
+
+Field record IND-02-02-R001: oil temperature 90.17 deg C; reference 88.87 deg C; load 88 percent. Reference agreement recorded.
+
+Archive copy retained for historical comparisons only.

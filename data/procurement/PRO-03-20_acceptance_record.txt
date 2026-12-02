@@ -1,0 +1,15 @@
+Supplier Evaluation - Acceptance Record
+
+Document PRO-03-20 | Site C | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the supplier evaluation at Site C under reference PRO-03. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+Acceptance of the evidence package requires a documented decision by the supplier manager. Consult PRO-03-05 for the actual outcome of case PRO-03-CASE-27; no separate result is asserted here.
+
+Record handling
+Use document identifier PRO-03-20 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The supplier manager is the designated contact.
+
+Related records
+Current specification: PRO-03-01. Response procedure: PRO-03-04. Incident reference: PRO-03-03. Verification record: PRO-03-05.

@@ -1,0 +1,15 @@
+Packing Station - Quality Review
+
+Document LOG-05-18 | Site E | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the packing station at Site E under reference LOG-05. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+Quality review checks that pick list and inspection record is complete, identifiers match and superseded documents are not used as active requirements.
+
+Record handling
+Use document identifier LOG-05-18 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The operations lead is the designated contact.
+
+Related records
+Current specification: LOG-05-01. Response procedure: LOG-05-04. Incident reference: LOG-05-03. Verification record: LOG-05-05.

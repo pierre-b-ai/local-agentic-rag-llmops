@@ -1,0 +1,15 @@
+Onboarding Process - Lessons Learned
+
+Document HUM-01-14 | Site A | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the onboarding process at Site A under reference HUM-01. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+The review of missing induction record highlighted the importance of distinguishing draft and issued records. Future teams should preserve onboarding checklist and completion record and avoid unsupported conclusions.
+
+Record handling
+Use document identifier HUM-01-14 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The HR coordinator is the designated contact.
+
+Related records
+Current specification: HUM-01-01. Response procedure: HUM-01-04. Incident reference: HUM-01-03. Verification record: HUM-01-05.

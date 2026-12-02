@@ -1,0 +1,15 @@
+Api Gateway - Quality Review
+
+Document SOF-01-18 | Site A | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the API gateway at Site A under reference SOF-01. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+Quality review checks that trace export and service metrics is complete, identifiers match and superseded documents are not used as active requirements.
+
+Record handling
+Use document identifier SOF-01-18 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The backend engineer is the designated contact.
+
+Related records
+Current specification: SOF-01-01. Response procedure: SOF-01-04. Incident reference: SOF-01-03. Verification record: SOF-01-05.

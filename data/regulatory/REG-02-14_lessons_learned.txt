@@ -1,0 +1,15 @@
+Document Control - Lessons Learned
+
+Document REG-02-14 | Site B | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the document control at Site B under reference REG-02. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+The review of obsolete procedure use highlighted the importance of distinguishing draft and issued records. Future teams should preserve revision register and distribution log and avoid unsupported conclusions.
+
+Record handling
+Use document identifier REG-02-14 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The document controller is the designated contact.
+
+Related records
+Current specification: REG-02-01. Response procedure: REG-02-04. Incident reference: REG-02-03. Verification record: REG-02-05.

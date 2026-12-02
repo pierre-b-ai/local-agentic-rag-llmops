@@ -1,0 +1,30 @@
+Shift Log
+IND-08-07 | ISSUED | FICTIONAL TRAINING RECORD
+
+Section 1
+Handover context / Handover context | IND-08-07-R001
+T-808 - hydraulic power unit; service: press actuation.
+
+The operator report of slow response should retain the commanded function and the associated process state. An observed temperature rise may provide supporting context, but it does not establish whether the initiating cause lies in the actuator or elsewhere. The original report remains distinct from the later fault finding.
+
+Field record IND-08-07-R001: return oil temperature 63.73 deg C; reference 61.52 deg C; load 70 percent. Reference agreement recorded.
+
+Handover entries preserve observations without assigning final causation.
+
+Section 2
+Open observations / Pressure storage | IND-08-07-R002
+T-808 - hydraulic power unit; service: press actuation.
+
+Shift handover for T-808: the team observed slow actuator response accompanied by oil heating. The shift record does not establish the final fault classification.
+
+An accumulator changes the transient relationship between pump flow and actuator demand. Its presence belongs in the hydraulic configuration record.
+
+Field record IND-08-07-R002: return oil temperature 41.6 deg C; reference 38.21 deg C; load 74 percent. Reference check required.
+
+Section 3
+Incoming shift questions / Return circuit | IND-08-07-R003
+T-808 - hydraulic power unit; service: press actuation.
+
+Back pressure in the return manifold may influence several actuators at once. A local response problem is not necessarily caused by a local component.
+
+Field record IND-08-07-R003: return oil temperature 50.17 deg C; reference 53.31 deg C; load 83 percent. Reference check required.

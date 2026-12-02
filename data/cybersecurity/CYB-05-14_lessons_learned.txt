@@ -1,0 +1,15 @@
+Patch Service - Lessons Learned
+
+Document CYB-05-14 | Site E | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the patch service at Site E under reference CYB-05. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+The review of overdue updates highlighted the importance of distinguishing draft and issued records. Future teams should preserve asset inventory and patch compliance report and avoid unsupported conclusions.
+
+Record handling
+Use document identifier CYB-05-14 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The security engineer is the designated contact.
+
+Related records
+Current specification: CYB-05-01. Response procedure: CYB-05-04. Incident reference: CYB-05-03. Verification record: CYB-05-05.

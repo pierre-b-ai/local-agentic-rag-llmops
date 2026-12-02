@@ -1,0 +1,30 @@
+Shift Log
+IND-07-07 | ISSUED | FICTIONAL TRAINING RECORD
+
+Section 1
+Handover context / Shift handover | IND-07-07-R001
+V-707 - control valve; service: process water regulation.
+
+Shift handover for V-707: the team observed stepwise travel on a smooth command ramp. The shift record does not establish the final fault classification.
+
+The observation of irregular travel is most useful when associated with the direction of movement and the process condition. A qualitative operator report may define the interval for further investigation. It should not be retrospectively rewritten as proof of a specific mechanism.
+
+Field record IND-07-07-R001: position deviation 2.84 percent; reference 2.67 percent; load 84 percent. Reference check required.
+
+Handover entries preserve observations without assigning final causation.
+
+Section 2
+Open observations / Feedback geometry | IND-07-07-R002
+V-707 - control valve; service: process water regulation.
+
+A loose linkage can create apparent travel error even when the stem moves normally. The distinction between indicated and physical displacement is essential.
+
+Field record IND-07-07-R002: position deviation 2.56 percent; reference 2.38 percent; load 60 percent. Reference check required.
+
+Section 3
+Incoming shift questions / Loop interaction | IND-07-07-R003
+V-707 - control valve; service: process water regulation.
+
+A controller responding to delayed process feedback can produce oscillatory commands. Command oscillation and valve stick-slip require different evidence.
+
+Field record IND-07-07-R003: position deviation 3.34 percent; reference 3.27 percent; load 92 percent. Reference agreement recorded.

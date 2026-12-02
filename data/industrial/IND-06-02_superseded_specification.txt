@@ -1,0 +1,14 @@
+Superseded Specification
+IND-06-02 | SUPERSEDED | FICTIONAL TRAINING RECORD
+
+Section 1
+Archive provenance / Historical temperature assessment | IND-06-02-R001
+M-606 - induction motor; service: mixing line drive.
+
+Revision B listed maximum winding temperature for M-606 as 120 deg C. This revision is superseded and must not be used as the current acceptance criterion.
+
+Earlier acceptance reports may be based on a withdrawn winding-temperature criterion. Their environmental and loading observations can still support a historical comparison. The status of the referenced specification determines whether its limit remains applicable to a current assessment.
+
+Field record IND-06-02-R001: winding temperature 79.06 deg C; reference 79.66 deg C; load 70 percent. Reference agreement recorded.
+
+Archive copy retained for historical comparisons only.

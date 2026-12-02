@@ -1,0 +1,15 @@
+Service Contract - Lessons Learned
+
+Document PRO-02-14 | Site B | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the service contract at Site B under reference PRO-02. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+The review of late deliverable highlighted the importance of distinguishing draft and issued records. Future teams should preserve milestone register and delivery record and avoid unsupported conclusions.
+
+Record handling
+Use document identifier PRO-02-14 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The contract manager is the designated contact.
+
+Related records
+Current specification: PRO-02-01. Response procedure: PRO-02-04. Incident reference: PRO-02-03. Verification record: PRO-02-05.

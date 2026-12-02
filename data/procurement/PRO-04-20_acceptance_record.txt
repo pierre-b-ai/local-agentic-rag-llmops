@@ -1,0 +1,15 @@
+Framework Agreement - Acceptance Record
+
+Document PRO-04-20 | Site D | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the framework agreement at Site D under reference PRO-04. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+Acceptance of the evidence package requires a documented decision by the commercial lead. Consult PRO-04-05 for the actual outcome of case PRO-04-CASE-27; no separate result is asserted here.
+
+Record handling
+Use document identifier PRO-04-20 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The commercial lead is the designated contact.
+
+Related records
+Current specification: PRO-04-01. Response procedure: PRO-04-04. Incident reference: PRO-04-03. Verification record: PRO-04-05.

@@ -1,0 +1,30 @@
+Shift Log
+IND-09-07 | ISSUED | FICTIONAL TRAINING RECORD
+
+Section 1
+Handover context / Shift report | IND-09-07-R001
+D-909 - belt conveyor; service: bulk material transfer.
+
+A reported belt drift should be associated with the observed station and the material-transfer condition. These details help the incoming shift identify comparable observations. The handover must not convert a location description into an unsupported fault classification.
+
+Field record IND-09-07-R001: belt tracking deviation 13.39 mm; reference 12.92 mm; load 83 percent. Reference agreement recorded.
+
+Handover entries preserve observations without assigning final causation.
+
+Section 2
+Open observations / Tension | IND-09-07-R002
+D-909 - belt conveyor; service: bulk material transfer.
+
+Belt tension affects sag and contact with supporting rollers. Changes in the take-up position must be interpreted with the belt loading and operating history.
+
+Field record IND-09-07-R002: belt tracking deviation 11.74 mm; reference 11.64 mm; load 69 percent. Reference agreement recorded.
+
+Section 3
+Incoming shift questions / Splice geometry | IND-09-07-R003
+D-909 - belt conveyor; service: bulk material transfer.
+
+Shift handover for D-909: the team observed local belt drift near the return station. The shift record does not establish the final fault classification.
+
+An asymmetric splice can cause periodic tracking disturbance tied to belt circulation rather than to a stationary support location.
+
+Field record IND-09-07-R003: belt tracking deviation 13.95 mm; reference 14.13 mm; load 82 percent. Reference agreement recorded.

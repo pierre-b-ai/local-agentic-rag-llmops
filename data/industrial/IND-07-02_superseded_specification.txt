@@ -1,0 +1,14 @@
+Superseded Specification
+IND-07-02 | SUPERSEDED | FICTIONAL TRAINING RECORD
+
+Section 1
+Archive provenance / Archived travel requirement | IND-07-02-R001
+V-707 - control valve; service: process water regulation.
+
+Revision B listed maximum position deviation for V-707 as 5 percent. This revision is superseded and must not be used as the current acceptance criterion.
+
+The previous deviation criterion belongs to a withdrawn configuration issue. Historical travel tests remain evidence of behavior at the time of testing, provided the test conditions are understood. Their former acceptance value cannot be used as the current requirement.
+
+Field record IND-07-02-R001: position deviation 2.79 percent; reference 2.67 percent; load 85 percent. Reference agreement recorded.
+
+Archive copy retained for historical comparisons only.

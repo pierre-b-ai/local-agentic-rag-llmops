@@ -1,0 +1,15 @@
+Patch Service - Acceptance Record
+
+Document CYB-05-20 | Site E | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the patch service at Site E under reference CYB-05. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+Acceptance of the evidence package requires a documented decision by the security engineer. Consult CYB-05-05 for the actual outcome of case CYB-05-CASE-27; no separate result is asserted here.
+
+Record handling
+Use document identifier CYB-05-20 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The security engineer is the designated contact.
+
+Related records
+Current specification: CYB-05-01. Response procedure: CYB-05-04. Incident reference: CYB-05-03. Verification record: CYB-05-05.

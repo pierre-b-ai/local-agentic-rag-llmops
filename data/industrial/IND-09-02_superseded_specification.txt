@@ -1,0 +1,14 @@
+Superseded Specification
+IND-09-02 | SUPERSEDED | FICTIONAL TRAINING RECORD
+
+Section 1
+Archive provenance / Historical tracking basis | IND-09-02-R001
+D-909 - belt conveyor; service: bulk material transfer.
+
+Revision B listed maximum belt tracking deviation for D-909 as 18 mm. This revision is superseded and must not be used as the current acceptance criterion.
+
+Archived inspection reports may use the withdrawn tracking criterion. Their observations remain useful when the measurement station and loading state are identifiable. The superseded acceptance value is not an alternative to the current controlled requirement.
+
+Field record IND-09-02-R001: belt tracking deviation 10.8 mm; reference 10.23 mm; load 47 percent. Reference check required.
+
+Archive copy retained for historical comparisons only.

@@ -1,0 +1,15 @@
+Bid Assessment - Acceptance Record
+
+Document PRO-05-20 | Site E | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the bid assessment at Site E under reference PRO-05. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+Acceptance of the evidence package requires a documented decision by the tender analyst. Consult PRO-05-05 for the actual outcome of case PRO-05-CASE-27; no separate result is asserted here.
+
+Record handling
+Use document identifier PRO-05-20 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The tender analyst is the designated contact.
+
+Related records
+Current specification: PRO-05-01. Response procedure: PRO-05-04. Incident reference: PRO-05-03. Verification record: PRO-05-05.

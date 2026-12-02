@@ -1,0 +1,15 @@
+Onboarding Process - Acceptance Record
+
+Document HUM-01-20 | Site A | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the onboarding process at Site A under reference HUM-01. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+Acceptance of the evidence package requires a documented decision by the HR coordinator. Consult HUM-01-05 for the actual outcome of case HUM-01-CASE-27; no separate result is asserted here.
+
+Record handling
+Use document identifier HUM-01-20 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The HR coordinator is the designated contact.
+
+Related records
+Current specification: HUM-01-01. Response procedure: HUM-01-04. Incident reference: HUM-01-03. Verification record: HUM-01-05.

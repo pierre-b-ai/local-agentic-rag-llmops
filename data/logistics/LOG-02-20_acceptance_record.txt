@@ -1,0 +1,15 @@
+Cold Storage - Acceptance Record
+
+Document LOG-02-20 | Site B | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the cold storage at Site B under reference LOG-02. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+Acceptance of the evidence package requires a documented decision by the warehouse quality lead. Consult LOG-02-05 for the actual outcome of case LOG-02-CASE-27; no separate result is asserted here.
+
+Record handling
+Use document identifier LOG-02-20 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The warehouse quality lead is the designated contact.
+
+Related records
+Current specification: LOG-02-01. Response procedure: LOG-02-04. Incident reference: LOG-02-03. Verification record: LOG-02-05.

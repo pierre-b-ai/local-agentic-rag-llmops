@@ -1,0 +1,15 @@
+Document Control - Acceptance Record
+
+Document REG-02-20 | Site B | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the document control at Site B under reference REG-02. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+Acceptance of the evidence package requires a documented decision by the document controller. Consult REG-02-05 for the actual outcome of case REG-02-CASE-27; no separate result is asserted here.
+
+Record handling
+Use document identifier REG-02-20 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The document controller is the designated contact.
+
+Related records
+Current specification: REG-02-01. Response procedure: REG-02-04. Incident reference: REG-02-03. Verification record: REG-02-05.

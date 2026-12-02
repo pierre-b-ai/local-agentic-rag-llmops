@@ -1,0 +1,15 @@
+Supplier Evaluation - Lessons Learned
+
+Document PRO-03-14 | Site C | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the supplier evaluation at Site C under reference PRO-03. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+The review of incomplete scorecard highlighted the importance of distinguishing draft and issued records. Future teams should preserve scorecard and evaluation record and avoid unsupported conclusions.
+
+Record handling
+Use document identifier PRO-03-14 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The supplier manager is the designated contact.
+
+Related records
+Current specification: PRO-03-01. Response procedure: PRO-03-04. Incident reference: PRO-03-03. Verification record: PRO-03-05.

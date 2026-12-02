@@ -1,0 +1,30 @@
+Shift Log
+IND-05-07 | ISSUED | FICTIONAL TRAINING RECORD
+
+Section 1
+Handover context / Shift record | IND-05-07-R001
+F-505 - bag filter; service: dust extraction.
+
+The observation of persistent differential pressure after cleaning is useful when accompanied by the sequence of cleaning events and operating demand. A handover should retain the distinction between a controller command and its observed process consequence. Later fault classification must not overwrite the original observation.
+
+Field record IND-05-07-R001: differential pressure 1590.92 Pa; reference 1562.93 Pa; load 64 percent. Reference agreement recorded.
+
+Handover entries preserve observations without assigning final causation.
+
+Section 2
+Open observations / Air balance | IND-05-07-R002
+F-505 - bag filter; service: dust extraction.
+
+Shift handover for F-505: the team observed pressure drop remains high after cleaning. The shift record does not establish the final fault classification.
+
+A change in branch damper position alters the flow presented to the filter. Pressure loss must be interpreted alongside the extraction system configuration.
+
+Field record IND-05-07-R002: differential pressure 980.85 Pa; reference 965.86 Pa; load 71 percent. Reference agreement recorded.
+
+Section 3
+Incoming shift questions / Media integrity | IND-05-07-R003
+F-505 - bag filter; service: dust extraction.
+
+A tear in filter fabric can reduce hydraulic resistance while increasing downstream particle concentration. Differential pressure and containment performance are therefore separate indicators.
+
+Field record IND-05-07-R003: differential pressure 1026.82 Pa; reference 1027.86 Pa; load 91 percent. Reference agreement recorded.

@@ -1,0 +1,30 @@
+Shift Log
+IND-10-07 | ISSUED | FICTIONAL TRAINING RECORD
+
+Section 1
+Handover context / Handover observation | IND-10-07-R001
+B-010 - water storage tank; service: buffer storage.
+
+Shift handover for B-010: the team observed indicated level differs from the local gauge. The shift record does not establish the final fault classification.
+
+The incoming operator needs to know whether the reported gauge discrepancy occurred during a stable interval or while inventory was changing. The original observation can guide later comparisons without constituting a diagnosis. The fault classification belongs to the completed investigation.
+
+Field record IND-10-07-R001: level deviation 18.03 mm; reference 17.76 mm; load 72 percent. Reference agreement recorded.
+
+Handover entries preserve observations without assigning final causation.
+
+Section 2
+Open observations / Venting | IND-10-07-R002
+B-010 - water storage tank; service: buffer storage.
+
+A restricted vent can change the pressure boundary above the liquid. This is relevant when interpreting a differential pressure measurement.
+
+Field record IND-10-07-R002: level deviation 23.71 mm; reference 25 mm; load 87 percent. Reference check required.
+
+Section 3
+Incoming shift questions / Time alignment | IND-10-07-R003
+B-010 - water storage tank; service: buffer storage.
+
+A damped transmitter signal may lag a visual observation during filling or withdrawal. Comparing readings requires attention to the time interval and signal filtering.
+
+Field record IND-10-07-R003: level deviation 28.26 mm; reference 27.82 mm; load 65 percent. Reference agreement recorded.

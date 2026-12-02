@@ -1,0 +1,15 @@
+Supplier Lane - Quality Review
+
+Document LOG-03-18 | Site C | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the supplier lane at Site C under reference LOG-03. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+Quality review checks that purchase order and delivery history is complete, identifiers match and superseded documents are not used as active requirements.
+
+Record handling
+Use document identifier LOG-03-18 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The supply planner is the designated contact.
+
+Related records
+Current specification: LOG-03-01. Response procedure: LOG-03-04. Incident reference: LOG-03-03. Verification record: LOG-03-05.

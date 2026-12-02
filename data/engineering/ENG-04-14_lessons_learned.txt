@@ -1,0 +1,15 @@
+Electrical Cabinet - Lessons Learned
+
+Document ENG-04-14 | Site D | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the electrical cabinet at Site D under reference ENG-04. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+The review of clearance deviation highlighted the importance of distinguishing draft and issued records. Future teams should preserve layout drawing and inspection sheet and avoid unsupported conclusions.
+
+Record handling
+Use document identifier ENG-04-14 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The electrical engineer is the designated contact.
+
+Related records
+Current specification: ENG-04-01. Response procedure: ENG-04-04. Incident reference: ENG-04-03. Verification record: ENG-04-05.

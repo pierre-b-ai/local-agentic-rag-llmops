@@ -1,0 +1,15 @@
+Cache Service - Lessons Learned
+
+Document SOF-05-14 | Site E | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the cache service at Site E under reference SOF-05. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+The review of low hit rate highlighted the importance of distinguishing draft and issued records. Future teams should preserve cache metrics and configuration history and avoid unsupported conclusions.
+
+Record handling
+Use document identifier SOF-05-14 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The SRE is the designated contact.
+
+Related records
+Current specification: SOF-05-01. Response procedure: SOF-05-04. Incident reference: SOF-05-03. Verification record: SOF-05-05.

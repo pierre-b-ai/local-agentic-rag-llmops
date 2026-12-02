@@ -1,0 +1,30 @@
+Shift Log
+IND-03-07 | ISSUED | FICTIONAL TRAINING RECORD
+
+Section 1
+Handover context / Shift handover | IND-03-07-R001
+H-303 - plate heat exchanger; service: closed-loop cooling.
+
+The operator report of a changed outlet temperature needs its associated inlet condition and process demand. The incoming shift may otherwise interpret an ordinary load change as equipment deterioration. The handover remains an observation record and is not a substitute for the later engineering conclusion.
+
+Field record IND-03-07-R001: differential pressure 58.14 kPa; reference 54.66 kPa; load 62 percent. Reference check required.
+
+Handover entries preserve observations without assigning final causation.
+
+Section 2
+Open observations / Fluid separation | IND-03-07-R002
+H-303 - plate heat exchanger; service: closed-loop cooling.
+
+A gasket defect can permit leakage across a boundary without producing an obvious external wet area. Chemical or conductivity evidence may help distinguish mixing from external leakage.
+
+Field record IND-03-07-R002: differential pressure 57.9 kPa; reference 55.3 kPa; load 76 percent. Reference agreement recorded.
+
+Section 3
+Incoming shift questions / Sensor behavior | IND-03-07-R003
+H-303 - plate heat exchanger; service: closed-loop cooling.
+
+Shift handover for H-303: the team observed loss of heat transfer at stable flow. The shift record does not establish the final fault classification.
+
+Two transmitters with different response times can show a transient differential during a rapid flow change. Simultaneous time stamps do not by themselves establish equivalent dynamic response.
+
+Field record IND-03-07-R003: differential pressure 59.64 kPa; reference 59.72 kPa; load 76 percent. Reference agreement recorded.

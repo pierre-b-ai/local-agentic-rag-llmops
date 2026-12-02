@@ -1,0 +1,15 @@
+Packing Station - Acceptance Record
+
+Document LOG-05-20 | Site E | Revision B | ISSUED | Synthetic internal demonstration, 2026.
+
+Purpose and scope
+This record concerns the packing station at Site E under reference LOG-05. It is a fictional internal record for retrieval evaluation.
+
+Controlled information
+Acceptance of the evidence package requires a documented decision by the operations lead. Consult LOG-05-05 for the actual outcome of case LOG-05-CASE-27; no separate result is asserted here.
+
+Record handling
+Use document identifier LOG-05-20 when citing this record. Maintain the distinction between observations, proposed changes and approved requirements. The operations lead is the designated contact.
+
+Related records
+Current specification: LOG-05-01. Response procedure: LOG-05-04. Incident reference: LOG-05-03. Verification record: LOG-05-05.
