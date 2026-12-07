@@ -2,7 +2,7 @@
 
 A local-first document intelligence platform exploring advanced RAG architectures, agentic workflows and LLMOps, with a focus on **data sovereignty, modularity, reproducibility and software engineering**.
 
-**Current version: V1 — Hybrid retrieval**
+**Current version: V2 — Quantitative evaluation**
 
 ## Key Features
 
@@ -58,7 +58,7 @@ The project includes ten synthetic corpora covering industrial engineering, cybe
 
 The enhanced industrial corpus includes conflicting specifications, superseded revisions and approved technical requirements.
 
-All documents are fictional. The 315 evaluation questions provide reference answers and expected documentary evidence for future benchmarks.
+All documents are fictional. The 315 evaluation questions provide reference answers and expected documentary evidence for reproducible benchmarks.
 
 ## Installation
 
@@ -175,6 +175,8 @@ Despite the obsolete document ranking first, the LLM correctly identified the ap
 
 This selected test demonstrates successful interpretation of conflicting documentary evidence. It is not a quantitative performance benchmark.
 
+See [evaluation protocol](docs/V2.md) for runnable benchmarks. No measured benchmark is claimed yet.
+
 ## Data Sovereignty and Current Limitations
 
 Document processing, embeddings, vector storage and LLM inference run locally. Internet access is required for initial provisioning, but not for normal RAG execution.
@@ -189,7 +191,7 @@ Full clean-environment reproducibility, network traffic auditing and quantitativ
 |---|---|---|
 | V0 | Dense RAG and modular full-stack baseline | Implemented |
 | V1 | Hybrid retrieval, BM25, RRF and document lifecycle | Implemented |
-| V2 | Retrieval and generation evaluation | Planned |
+| V2 | Retrieval and generation evaluation | Implemented |
 | V3 | Agentic orchestration with LangGraph | Planned |
 | V4 | LLMOps, Langfuse and model comparison | Planned |
 | V5 | Robustness, security, testing and industrialization | Planned |

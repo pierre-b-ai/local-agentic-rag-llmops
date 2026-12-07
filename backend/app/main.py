@@ -14,7 +14,7 @@ from .config import OLLAMA_URL, LLM_MODEL
 
 app = FastAPI(
     title="Local Agentic RAG API",
-    version="0.1.0",
+    version="0.2.0",
 )
 
 

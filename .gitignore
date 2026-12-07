@@ -23,3 +23,7 @@ coverage/
 # FR : Sauvegardes et rapports privés de consolidation.
 # EN : Private consolidation backups and reports.
 .audit-v0/
+
+# FR : Rapports locaux potentiellement sensibles.
+# EN : Potentially sensitive local reports.
+reports/
