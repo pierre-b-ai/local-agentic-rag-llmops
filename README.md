@@ -2,7 +2,7 @@
 
 A local-first document intelligence platform exploring advanced RAG architectures, agentic workflows and LLMOps, with a focus on **data sovereignty, modularity, reproducibility and software engineering**.
 
-**Current version: V2 — Quantitative evaluation**
+**Current version: V3 — Agentic RAG**
 
 ## Key Features
 
@@ -30,7 +30,7 @@ A local-first document intelligence platform exploring advanced RAG architecture
 | LLM inference | Ollama — Gemma 4 12B |
 | Embeddings | BAAI/bge-small-en-v1.5 |
 | Infrastructure | Docker Compose |
-| Agent orchestration | LangGraph (planned) |
+| Agent orchestration | LangGraph |
 | Observability | Langfuse (planned) |
 | Automated testing | Pytest |
 
@@ -177,6 +177,8 @@ This selected test demonstrates successful interpretation of conflicting documen
 
 See [evaluation protocol](docs/V2.md) for runnable benchmarks. No measured benchmark is claimed yet.
 
+See [agentic workflow](docs/V3.md) for the bounded decision graph.
+
 ## Data Sovereignty and Current Limitations
 
 Document processing, embeddings, vector storage and LLM inference run locally. Internet access is required for initial provisioning, but not for normal RAG execution.
@@ -192,7 +194,7 @@ Full clean-environment reproducibility, network traffic auditing and quantitativ
 | V0 | Dense RAG and modular full-stack baseline | Implemented |
 | V1 | Hybrid retrieval, BM25, RRF and document lifecycle | Implemented |
 | V2 | Retrieval and generation evaluation | Implemented |
-| V3 | Agentic orchestration with LangGraph | Planned |
+| V3 | Agentic orchestration with LangGraph | Implemented |
 | V4 | LLMOps, Langfuse and model comparison | Planned |
 | V5 | Robustness, security, testing and industrialization | Planned |
 | V6 | Business profiles, benchmarks and final consolidation | Planned |

@@ -1,10 +1,11 @@
 // FR : Formulaire contrôlé ; empêche les soumissions pendant une requête.
 // EN : Controlled form; prevents submission during a request.
 import type { FormEvent } from "react";
-import type { RetrievalMode } from "../types/rag";
+import type { RetrievalMode, Workflow } from "../types/rag";
 
 type Props = {
   collections: string[]; models: string[]; collection: string; model: string;
+  workflow: Workflow; onWorkflowChange: (value: Workflow) => void;
   mode: RetrievalMode; onModeChange: (value: RetrievalMode) => void;
   question: string; loading: boolean; initializing: boolean;
   onCollectionChange: (value: string) => void; onModelChange: (value: string) => void;
@@ -34,6 +35,11 @@ export default function QueryForm(p: Props) {
         </select>
       </label>
     </div>
+    <label htmlFor="workflow">Workflow
+      <select id="workflow" value={p.workflow} onChange={e => p.onWorkflowChange(e.target.value as Workflow)} disabled={busy}>
+        <option value="agentic">Agentic (LangGraph)</option><option value="baseline">Baseline</option>
+      </select>
+    </label>
     <label htmlFor="mode">Retrieval mode
       <select id="mode" value={p.mode} onChange={e => p.onModeChange(e.target.value as RetrievalMode)} disabled={busy}>
         <option value="hybrid">Hybrid (RRF)</option><option value="dense">Dense (cosine)</option><option value="bm25">Lexical (BM25)</option>

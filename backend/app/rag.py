@@ -1,7 +1,8 @@
 """FR : Pipeline RAG : recherche, contexte numéroté, réponse et sources récupérées.
 EN : RAG pipeline: retrieval, numbered context, answer and retrieved sources.
 """
-from pathlib import Path
+from pathlib import PurePosixPath
+from typing import Literal
 
 from qdrant_client.models import ScoredPoint
 
@@ -20,7 +21,7 @@ def build_context(points: list[ScoredPoint]) -> str:
         payload = point.payload or {}
         metadata = payload.get("metadata", {})
 
-        source = Path(metadata.get("source", "Unknown")).name
+        source = PurePosixPath(metadata.get("source", "Unknown").replace("\\", "/")).name
         page = metadata.get("page")
         text = payload.get("page_content", "")
 
@@ -34,7 +35,7 @@ def build_context(points: list[ScoredPoint]) -> str:
     return "\n\n".join(sections)
 
 
-def run_rag(
+def run_baseline(
     question: str,
     collection_name: str,
     model: str = LLM_MODEL,
@@ -48,7 +49,10 @@ def run_rag(
 
     if not points:
         return {
-            "answer": "Aucun passage documentaire trouvé.",
+            "answer": "Insufficient evidence.",
+            "status": "abstained",
+            "workflow": "baseline",
+            "steps": ["retrieve", "abstain"],
             "sources": [],
             "retrieval_mode": mode,
         }
@@ -57,7 +61,21 @@ def run_rag(
 
     answer = generate_answer(question, context, model)
 
-    sources = [
+    return {
+        "answer": answer,
+        "sources": format_sources(points),
+        "status": "abstained" if answer.strip().casefold() == "insufficient evidence." else "answered",
+        "workflow": "baseline",
+        "steps": ["retrieve", "generate"],
+        "retrieval_mode": mode,
+    }
+
+
+def format_sources(points: list[ScoredPoint]) -> list[dict]:
+    """FR : Numérotation cohérente avec le contexte transmis.
+    EN : Number sources consistently with the provided context.
+    """
+    return [
         {
             "reference": i,
             "id": str(point.id),
@@ -67,8 +85,17 @@ def run_rag(
         for i, point in enumerate(points, start=1)
     ]
 
-    return {
-        "answer": answer,
-        "sources": sources,
-        "retrieval_mode": mode,
-    }
+
+
+Workflow = Literal["baseline", "agentic"]
+
+
+def run_rag(question: str, collection_name: str, model: str = LLM_MODEL,
+            mode: RetrievalMode = "hybrid", workflow: Workflow = "agentic") -> dict:
+    """FR : Le mode de référence reste accessible pour comparer les approches.
+    EN : The reference workflow remains available for comparison.
+    """
+    if workflow == "baseline":
+        return run_baseline(question, collection_name, model, mode)
+    from .agent.graph import run_agent
+    return run_agent(question, collection_name, model, mode)

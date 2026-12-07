@@ -11,7 +11,8 @@ export type Source = {
 };
 
 export type RetrievalMode = "dense" | "bm25" | "hybrid";
-export type RagRequest = { question: string; collection_name: string; model: string; mode: RetrievalMode };
-export type RagResponse = { answer: string; sources: Source[]; retrieval_mode: RetrievalMode };
+export type Workflow = "baseline" | "agentic";
+export type RagRequest = { question: string; collection_name: string; model: string; mode: RetrievalMode; workflow: Workflow };
+export type RagResponse = { answer: string; sources: Source[]; retrieval_mode: RetrievalMode; workflow: Workflow; status: string; steps: string[]; rewrites?: number; search_query?: string };
 export type CollectionsResponse = { collections: string[] };
 export type ModelsResponse = { models: string[]; default: string };

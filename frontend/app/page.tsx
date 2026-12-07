@@ -10,7 +10,7 @@ import QueryForm from "../components/QueryForm";
 import AnswerPanel from "../components/AnswerPanel";
 import SourcesPanel from "../components/SourcesPanel";
 import { getCollections, getModels, queryRag } from "../lib/api";
-import type { RagResponse, RetrievalMode } from "../types/rag";
+import type { RagResponse, RetrievalMode, Workflow } from "../types/rag";
 
 type CompletedQuery = { response: RagResponse; model: string; elapsedMs: number };
 
@@ -19,6 +19,7 @@ export default function Home() {
   const [models, setModels] = useState<string[]>([]);
   const [collection, setCollection] = useState("");
   const [model, setModel] = useState("");
+  const [workflow, setWorkflow] = useState<Workflow>("agentic");
   const [mode, setMode] = useState<RetrievalMode>("hybrid");
   const [question, setQuestion] = useState("");
   const [result, setResult] = useState<CompletedQuery | null>(null);
@@ -57,7 +58,7 @@ export default function Home() {
     const start = performance.now();
     const selectedModel = model;
     try {
-      const response = await queryRag({ question: question.trim(), collection_name: collection, model: selectedModel, mode });
+      const response = await queryRag({ question: question.trim(), collection_name: collection, model: selectedModel, mode, workflow });
       setResult({ response, model: selectedModel, elapsedMs: performance.now() - start });
     } catch (err) {
       setError(err instanceof Error ? err.message : "Unexpected error.");
@@ -70,11 +71,13 @@ export default function Home() {
   return <main className="shell">
     <Header />
     <QueryForm collections={collections} models={models} collection={collection} model={model}
-      mode={mode} onModeChange={setMode} question={question} loading={loading} initializing={initializing}
+      workflow={workflow} onWorkflowChange={setWorkflow} mode={mode} onModeChange={setMode} question={question} loading={loading} initializing={initializing}
       onCollectionChange={setCollection} onModelChange={setModel} onQuestionChange={setQuestion} onSubmit={submitQuestion} />
     {error && <p className="error" role="alert">{error}</p>}
     {result && <>
       <AnswerPanel answer={result.response.answer} model={result.model} elapsedMs={result.elapsedMs} sourceCount={result.response.sources.length} />
+      <p className="muted" role="status">Workflow: {result.response.steps.join(" → ")} · {result.response.status}</p>
+      {result.response.rewrites ? <p className="muted">Rewritten search: {result.response.search_query}</p> : null}
       <SourcesPanel sources={result.response.sources} mode={result.response.retrieval_mode} />
     </>}
   </main>;

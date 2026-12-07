@@ -6,7 +6,7 @@ import requests
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
-from .rag import run_rag
+from .rag import run_rag, Workflow
 from .retrieval import RetrievalMode
 from .vector_store import get_client
 from .config import OLLAMA_URL, LLM_MODEL
@@ -14,7 +14,7 @@ from .config import OLLAMA_URL, LLM_MODEL
 
 app = FastAPI(
     title="Local Agentic RAG API",
-    version="0.2.0",
+    version="0.3.0",
 )
 
 
@@ -23,6 +23,7 @@ class QueryRequest(BaseModel):
     collection_name: str = Field(min_length=1)
     model: str = LLM_MODEL
     mode: RetrievalMode = "hybrid"
+    workflow: Workflow = "agentic"
 
 
 @app.get("/health")
@@ -116,4 +117,5 @@ def query(request: QueryRequest):
         collection_name=request.collection_name,
         model=request.model,
         mode=request.mode,
+        workflow=request.workflow,
     )
