@@ -1,11 +1,11 @@
-"""FR : Pipeline dense : recherche, contexte numéroté, réponse et sources récupérées.
-EN : Dense pipeline: retrieval, numbered context, answer and retrieved sources.
+"""FR : Pipeline RAG : recherche, contexte numéroté, réponse et sources récupérées.
+EN : RAG pipeline: retrieval, numbered context, answer and retrieved sources.
 """
 from pathlib import Path
 
 from qdrant_client.models import ScoredPoint
 
-from .retrieval import retrieve
+from .retrieval import retrieve, RetrievalMode
 from .generation import generate_answer
 from .config import LLM_MODEL
 
@@ -38,17 +38,19 @@ def run_rag(
     question: str,
     collection_name: str,
     model: str = LLM_MODEL,
+    mode: RetrievalMode = "hybrid",
 ) -> dict:
 
     """FR : Retourne answer et sources ; sans passage, ne sollicite pas le LLM.
     EN : Return answer and sources; skip the LLM when no passage is retrieved.
     """
-    points = retrieve(question, collection_name)
+    points = retrieve(question, collection_name, mode=mode)
 
     if not points:
         return {
             "answer": "Aucun passage documentaire trouvé.",
             "sources": [],
+            "retrieval_mode": mode,
         }
 
     context = build_context(points)
@@ -68,4 +70,5 @@ def run_rag(
     return {
         "answer": answer,
         "sources": sources,
+        "retrieval_mode": mode,
     }

@@ -10,7 +10,7 @@ import QueryForm from "../components/QueryForm";
 import AnswerPanel from "../components/AnswerPanel";
 import SourcesPanel from "../components/SourcesPanel";
 import { getCollections, getModels, queryRag } from "../lib/api";
-import type { RagResponse } from "../types/rag";
+import type { RagResponse, RetrievalMode } from "../types/rag";
 
 type CompletedQuery = { response: RagResponse; model: string; elapsedMs: number };
 
@@ -19,6 +19,7 @@ export default function Home() {
   const [models, setModels] = useState<string[]>([]);
   const [collection, setCollection] = useState("");
   const [model, setModel] = useState("");
+  const [mode, setMode] = useState<RetrievalMode>("hybrid");
   const [question, setQuestion] = useState("");
   const [result, setResult] = useState<CompletedQuery | null>(null);
   const [initializing, setInitializing] = useState(true);
@@ -56,7 +57,7 @@ export default function Home() {
     const start = performance.now();
     const selectedModel = model;
     try {
-      const response = await queryRag({ question: question.trim(), collection_name: collection, model: selectedModel });
+      const response = await queryRag({ question: question.trim(), collection_name: collection, model: selectedModel, mode });
       setResult({ response, model: selectedModel, elapsedMs: performance.now() - start });
     } catch (err) {
       setError(err instanceof Error ? err.message : "Unexpected error.");
@@ -69,12 +70,12 @@ export default function Home() {
   return <main className="shell">
     <Header />
     <QueryForm collections={collections} models={models} collection={collection} model={model}
-      question={question} loading={loading} initializing={initializing}
+      mode={mode} onModeChange={setMode} question={question} loading={loading} initializing={initializing}
       onCollectionChange={setCollection} onModelChange={setModel} onQuestionChange={setQuestion} onSubmit={submitQuestion} />
     {error && <p className="error" role="alert">{error}</p>}
     {result && <>
       <AnswerPanel answer={result.response.answer} model={result.model} elapsedMs={result.elapsedMs} sourceCount={result.response.sources.length} />
-      <SourcesPanel sources={result.response.sources} />
+      <SourcesPanel sources={result.response.sources} mode={result.response.retrieval_mode} />
     </>}
   </main>;
 }

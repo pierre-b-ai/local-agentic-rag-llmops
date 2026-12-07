@@ -1,10 +1,10 @@
 // FR : Sources récupérées ; pages stockées à partir de zéro, affichées à partir de un.
 // EN : Retrieved sources; stored zero-based pages are displayed one-based.
-import type { Source } from "../types/rag";
-export default function SourcesPanel({ sources }: { sources: Source[] }) {
+import type { Source, RetrievalMode } from "../types/rag";
+export default function SourcesPanel({ sources, mode }: { sources: Source[]; mode: RetrievalMode }) {
   return <section className="sources" aria-labelledby="sources-title">
     <h2 id="sources-title">Retrieved sources ({sources.length})</h2>
-    <p className="muted">Retrieved passages, not necessarily cited by the model. Scores are cosine similarities, not confidence probabilities.</p>
+    <p className="muted">Retrieved passages, not necessarily cited by the model. Scores: {mode === "hybrid" ? "RRF" : mode === "bm25" ? "BM25" : "cosine similarity"} (not confidence probabilities).</p>
     {sources.map(source => {
       const metadata = source.payload?.metadata;
       const name = metadata?.source?.split(/[\\/]/).pop() || "Unknown source";

@@ -86,8 +86,57 @@ def index_points(
         for chunk, vector in zip(chunks, vectors, strict=True)
     ]
 
-    client.upsert(
+    # FR : Lots bornés pour limiter la taille des requêtes.
+    # EN : Bounded batches to limit request size.
+    for start in range(0, len(points), 128):
+        client.upsert(collection_name=collection_name, points=points[start:start + 128], wait=True)
+
+
+def ensure_text_index(collection_name: str) -> None:
+    """FR : Active BM25 sur le texte existant, sans recalculer les vecteurs.
+    EN : Enable BM25 on existing payload text without re-embedding.
+    """
+    client = get_client()
+    schema = client.get_collection(collection_name).payload_schema
+    existing = schema.get("page_content")
+    if existing:
+        params = existing.params
+        if isinstance(params, models.TextIndexParams) and (params.scoring is True or isinstance(params.scoring, models.TextScoringParams)):
+            return
+        raise ValueError("Existing page_content index is incompatible; review it before migration.")
+    client.create_payload_index(
         collection_name=collection_name,
-        points=points,
-        wait=True
+        field_name="page_content",
+        field_schema=models.TextIndexParams(
+            type=models.TextIndexType.TEXT, tokenizer=models.TokenizerType.WORD,
+            lowercase=True, scoring=True,
+        ),
+        wait=True,
     )
+
+
+def existing_ids(collection_name: str) -> set[str]:
+    """FR : Parcourt tous les points sans transférer leurs vecteurs.
+    EN : Scroll all points without transferring their vectors.
+    """
+    ids = set()
+    offset = None
+    while True:
+        points, offset = get_client().scroll(
+            collection_name=collection_name, limit=256, offset=offset,
+            with_payload=False, with_vectors=False,
+        )
+        ids.update(str(point.id) for point in points)
+        if offset is None:
+            return ids
+
+
+def prune_points(collection_name: str, ids: set[str]) -> None:
+    """FR : Supprime uniquement les identifiants obsolètes explicitement calculés.
+    EN : Delete only explicitly computed obsolete point IDs.
+    """
+    ordered = sorted(ids)
+    for start in range(0, len(ordered), 128):
+        get_client().delete(collection_name=collection_name,
+                            points_selector=models.PointIdsList(points=[int(i) if i.isdecimal() else i for i in ordered[start:start + 128]]),
+                            wait=True)

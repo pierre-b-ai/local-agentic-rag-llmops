@@ -46,3 +46,8 @@ OLLAMA_URL = "http://localhost:11434"
 LLM_MODEL = "gemma4:12b"
 LLM_TEMPERATURE = 0.1
 LLM_CONTEXT_SIZE = 8192
+
+# FR : Candidats par branche avant fusion RRF.
+# EN : Candidates per retrieval branch before RRF fusion.
+PREFETCH_K = 32
+RRF_K = 60

@@ -2,17 +2,17 @@
 
 A local-first document intelligence platform exploring advanced RAG architectures, agentic workflows and LLMOps, with a focus on **data sovereignty, modularity, reproducibility and software engineering**.
 
-**Current version: V0 — Dense RAG baseline**
+**Current version: V1 — Hybrid retrieval**
 
 ## Key Features
 
 - Fully local document processing and LLM inference.
-- Semantic retrieval with Qdrant.
+- Dense, BM25 and hybrid RRF retrieval with Qdrant.
 - Modular ingestion and generation pipelines.
 - PDF, TXT and Markdown support.
 - Dynamic corpus and LLM selection.
 - Context-based answers with source citations.
-- Retrieved passages and similarity scores.
+- Retrieved passages and mode-specific ranking scores.
 - End-to-end request latency measurement.
 - 1,000 synthetic documents across 10 domains.
 - 315 evaluation questions.
@@ -32,7 +32,7 @@ A local-first document intelligence platform exploring advanced RAG architecture
 | Infrastructure | Docker Compose |
 | Agent orchestration | LangGraph (planned) |
 | Observability | Langfuse (planned) |
-| Automated testing | Pytest (planned) |
+| Automated testing | Pytest |
 
 ## Architecture
 
@@ -95,6 +95,8 @@ cd backend
 python -m app.ingestion
 cd ..
 ```
+
+For existing V0 collections, run `python -m app.ingestion --index-only` from `backend` instead: no re-embedding needed. See [V1 migration](docs/V1.md).
 
 Dependencies and the Qdrant image version are pinned to improve reproducibility. The constraints file reflects the reference Windows environment.
 
@@ -177,7 +179,7 @@ This selected test demonstrates successful interpretation of conflicting documen
 
 Document processing, embeddings, vector storage and LLM inference run locally. Internet access is required for initial provisioning, but not for normal RAG execution.
 
-Current limitations include dense-only retrieval, limited document lifecycle management, intermittent cold-start and model-switching errors, and the absence of production-level security hardening.
+Current limitations include non-transactional ingestion, intermittent cold-start and model-switching errors, and the absence of production-level security hardening.
 
 Full clean-environment reproducibility, network traffic auditing and quantitative evaluation remain to be completed.
 
@@ -186,7 +188,7 @@ Full clean-environment reproducibility, network traffic auditing and quantitativ
 | Version | Scope | Status |
 |---|---|---|
 | V0 | Dense RAG and modular full-stack baseline | Implemented |
-| V1 | Hybrid retrieval, BM25, RRF and document lifecycle | Planned |
+| V1 | Hybrid retrieval, BM25, RRF and document lifecycle | Implemented |
 | V2 | Retrieval and generation evaluation | Planned |
 | V3 | Agentic orchestration with LangGraph | Planned |
 | V4 | LLMOps, Langfuse and model comparison | Planned |

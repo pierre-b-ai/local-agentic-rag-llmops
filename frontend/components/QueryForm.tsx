@@ -1,9 +1,11 @@
 // FR : Formulaire contrôlé ; empêche les soumissions pendant une requête.
 // EN : Controlled form; prevents submission during a request.
 import type { FormEvent } from "react";
+import type { RetrievalMode } from "../types/rag";
 
 type Props = {
   collections: string[]; models: string[]; collection: string; model: string;
+  mode: RetrievalMode; onModeChange: (value: RetrievalMode) => void;
   question: string; loading: boolean; initializing: boolean;
   onCollectionChange: (value: string) => void; onModelChange: (value: string) => void;
   onQuestionChange: (value: string) => void; onSubmit: () => void;
@@ -32,6 +34,11 @@ export default function QueryForm(p: Props) {
         </select>
       </label>
     </div>
+    <label htmlFor="mode">Retrieval mode
+      <select id="mode" value={p.mode} onChange={e => p.onModeChange(e.target.value as RetrievalMode)} disabled={busy}>
+        <option value="hybrid">Hybrid (RRF)</option><option value="dense">Dense (cosine)</option><option value="bm25">Lexical (BM25)</option>
+      </select>
+    </label>
     <label htmlFor="question">Question
       <textarea id="question" value={p.question} onChange={e => p.onQuestionChange(e.target.value)} disabled={busy} rows={4} placeholder="Ask a question about your documents…" />
     </label>

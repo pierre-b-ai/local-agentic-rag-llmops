@@ -1,71 +1,83 @@
-"""FR : Indexation des corpus ; ne supprime pas les anciens points devenus obsolètes.
-EN : Corpus indexing; does not delete obsolete existing points.
+"""FR : Migration BM25 et synchronisation documentaire explicite, par corpus.
+EN : BM25 migration and explicit per-corpus document synchronization.
 """
-from app.config import DATA_DIR
-from app.loaders import load_corpus
-from app.chunking import split_documents
-from app.embeddings import embed_documents
-from app.vector_store import ensure_collection, index_points
+import argparse
+from pathlib import Path
+from .config import DATA_DIR
+from .loaders import load_corpus
+from .chunking import split_documents
+from .vector_store import (ensure_collection, ensure_text_index, existing_ids,
+                           generate_point_id, index_points, prune_points)
 
 
-# FR : PIPELINE D'INGESTION D'UN CORPUS
-# EN : CORPUS INGESTION PIPELINE
+def embed_documents(chunks):
+    from .embeddings import embed_documents as encode
+    return encode(chunks)
 
-def ingest_corpus(corpus_name: str) -> None:
 
-    """FR : Charge le dossier nommé puis indexe les chunks ; écrit dans Qdrant.
-    EN : Load the named directory and index its chunks; writes to Qdrant.
+def corpus_directory(name: str) -> Path:
+    """FR : Limite l'ingestion aux sous-dossiers immédiats de data.
+    EN : Restrict ingestion to immediate subdirectories of data.
     """
-    corpus_path = DATA_DIR / corpus_name
+    path = DATA_DIR / name
+    if not path.is_dir() or path.resolve().parent != DATA_DIR.resolve() or name != path.name:
+        raise ValueError(f"Unknown corpus: {name}")
+    return path
 
-    print(f"\n--- INGESTION: {corpus_name} ---")
 
-    # FR : 1. Chargement des documents
-    # EN : 1. Load documents
-    documents = load_corpus(corpus_path)
-    print(f"Documents chargés : {len(documents)}")
-
-    # FR : 2. Découpage en chunks
-    # EN : 2. Split into chunks
-    chunks = split_documents(documents)
-    print(f"Chunks générés : {len(chunks)}")
-
-    # FR : Vérification que le corpus contient du texte exploitable
-    # EN : Check that the corpus contains usable text
+def ingest_corpus(corpus_name: str, *, prune: bool = False) -> None:
+    """FR : Charge tout avant d'écrire ; ne supprime qu'après insertion réussie.
+    EN : Load everything before writing; delete only after a successful upsert.
+    """
+    path = corpus_directory(corpus_name)
+    chunks = split_documents(load_corpus(path))
     if not chunks:
-        print("Aucun contenu à indexer.")
-        return
-
-    # FR : 3. Génération des embeddings
-    # EN : 3. Generate embeddings
-    vectors = embed_documents(chunks)
-    print(f"Vecteurs générés : {len(vectors)}")
-
-    # FR : 4. Création de la collection Qdrant
-    # EN : 4. Create the Qdrant collection
+        raise ValueError("Empty corpus: existing points have been left untouched.")
+    # FR : Identifiants portables entre machines ; une migration V0 exige --prune.
+    # EN : Portable identifiers across machines; a V0 migration requires --prune.
+    for chunk in chunks:
+        source = Path(chunk.metadata["source"])
+        chunk.metadata["source"] = "data/" + source.relative_to(DATA_DIR).as_posix()
+    new_ids = {generate_point_id(chunk) for chunk in chunks}
+    if len(new_ids) != len(chunks):
+        raise ValueError("Duplicate chunk identifiers; ingestion aborted.")
     ensure_collection(corpus_name)
-
-    # FR : 5. Indexation des points
-    # EN : 5. Index points
+    old_ids = existing_ids(corpus_name) - new_ids
+    if old_ids and not prune:
+        raise ValueError(f"{len(old_ids)} obsolete points; rerun with --prune to synchronize.")
+    vectors = embed_documents(chunks)
     index_points(corpus_name, chunks, vectors)
+    ensure_text_index(corpus_name)
+    if old_ids:
+        prune_points(corpus_name, old_ids)
+    print(f"{corpus_name}: {len(chunks)} chunks, {len(old_ids)} obsolete points removed.")
 
-    print("Indexation terminée.")
+
+def ingest_all_corpora(*, prune: bool = False, index_only: bool = False) -> None:
+    for path in sorted(DATA_DIR.iterdir()):
+        if path.is_dir():
+            if index_only:
+                ensure_text_index(path.name)
+            else:
+                ingest_corpus(path.name, prune=prune)
 
 
-# FR : POINT D'ENTRÉE DU SCRIPT
-# EN : SCRIPT ENTRY POINT
-
-def ingest_all_corpora() -> None:
-    """FR : Indexe chaque sous-dossier de données dans sa propre collection.
-    EN : Index each data subdirectory in its own collection.
-    """
-    corpus_paths = sorted(DATA_DIR.iterdir())
-
-    for corpus_path in corpus_paths:
-        if corpus_path.is_dir():
-            ingest_corpus(corpus_path.name)
-
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--corpus", help="One corpus directory; default: all")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--index-only", action="store_true", help="Add BM25 to existing collections")
+    group.add_argument("--prune", action="store_true", help="Remove stale points after successful reindexing")
+    args = parser.parse_args()
+    if args.corpus:
+        corpus_directory(args.corpus)
+        if args.index_only:
+            ensure_text_index(args.corpus)
+        else:
+            ingest_corpus(args.corpus, prune=args.prune)
+    else:
+        ingest_all_corpora(prune=args.prune, index_only=args.index_only)
 
 
 if __name__ == "__main__":
-    ingest_all_corpora()
+    main()
