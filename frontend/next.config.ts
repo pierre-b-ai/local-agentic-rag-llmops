@@ -1,8 +1,13 @@
-// FR : Redirige les appels API vers FastAPI sur la boucle locale.
-// EN : Forwards API calls to FastAPI on loopback.
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+
+  // FR : Tolère le chargement initial du modèle.
+  // EN : Allows for initial model loading.
+  experimental: {
+    proxyTimeout: 600000,
+  },
+
   async rewrites() {
     return [
       {
