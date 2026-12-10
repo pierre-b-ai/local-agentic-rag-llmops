@@ -9,6 +9,7 @@ from qdrant_client.models import ScoredPoint
 from .retrieval import retrieve, RetrievalMode
 from .generation import generate_answer
 from .config import LLM_MODEL
+from .answer_status import is_abstention
 
 
 def build_context(points: list[ScoredPoint]) -> str:
@@ -40,6 +41,7 @@ def run_baseline(
     collection_name: str,
     model: str = LLM_MODEL,
     mode: RetrievalMode = "hybrid",
+    reasoning: bool | None = None,
 ) -> dict:
 
     """FR : Retourne answer et sources ; sans passage, ne sollicite pas le LLM.
@@ -59,12 +61,12 @@ def run_baseline(
 
     context = build_context(points)
 
-    answer = generate_answer(question, context, model)
+    answer = generate_answer(question, context, model, reasoning)
 
     return {
         "answer": answer,
         "sources": format_sources(points),
-        "status": "abstained" if answer.strip().casefold() == "insufficient evidence." else "answered",
+        "status": "abstained" if is_abstention(answer) else "answered",
         "workflow": "baseline",
         "steps": ["retrieve", "generate"],
         "retrieval_mode": mode,
@@ -91,11 +93,12 @@ Workflow = Literal["baseline", "agentic"]
 
 
 def run_rag(question: str, collection_name: str, model: str = LLM_MODEL,
-            mode: RetrievalMode = "hybrid", workflow: Workflow = "agentic") -> dict:
+            mode: RetrievalMode = "hybrid", workflow: Workflow = "agentic",
+            reasoning: bool | None = None) -> dict:
     """FR : Le mode de référence reste accessible pour comparer les approches.
     EN : The reference workflow remains available for comparison.
     """
     if workflow == "baseline":
-        return run_baseline(question, collection_name, model, mode)
+        return run_baseline(question, collection_name, model, mode, reasoning)
     from .agent.graph import run_agent
-    return run_agent(question, collection_name, model, mode)
+    return run_agent(question, collection_name, model, mode, reasoning)

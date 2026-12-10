@@ -14,6 +14,8 @@ A local-first document intelligence platform exploring advanced RAG architecture
 - Context-based answers with source citations.
 - Retrieved passages and mode-specific ranking scores.
 - End-to-end request latency measurement.
+- Selectable baseline and bounded LangGraph agentic workflows, with evidence grading and conditional query rewriting.
+- Configurable thinking mode for supported local models and paired workflow evaluation.
 - 1,000 synthetic documents across 10 domains.
 - 315 evaluation questions.
 - Offline operation after initial provisioning.
@@ -27,7 +29,7 @@ A local-first document intelligence platform exploring advanced RAG architecture
 | Frontend | Next.js, React, TypeScript |
 | RAG framework | LangChain |
 | Vector database | Qdrant 1.20.2 |
-| LLM inference | Ollama — Gemma 4 12B |
+| LLM inference | Ollama — selectable local models (MiMo 9B Q8 reference benchmark) |
 | Embeddings | BAAI/bge-small-en-v1.5 |
 | Infrastructure | Docker Compose |
 | Agent orchestration | LangGraph |
@@ -175,11 +177,24 @@ Despite the obsolete document ranking first, the LLM correctly identified the ap
 
 This selected test demonstrates successful interpretation of conflicting documentary evidence. It is not a quantitative performance benchmark.
 
-See [evaluation protocol](docs/V2.md) for runnable benchmarks. 
+See [evaluation protocol](docs/V2.md) for runnable retrieval and generation benchmarks.
 
-On the industrial development set, BM25 achieved 95.3% document recall, compared with 90.6% for hybrid retrieval and 76.6% for dense retrieval after warm-up. Results are based on 32 answerable questions.
+### V3 — Held-out industrial benchmark
 
-See [agentic workflow](docs/V3.md) for the bounded decision graph.
+On 10 December 2026, both workflows answered the same 54 held-out synthetic industrial questions (48 answerable, 6 unanswerable; 108 executions). Both used the same local model (`mimo-v2.6:9b-q8_0`), hybrid retrieval and thinking disabled. The model was selected using the development split before testing.
+
+| Metric | Baseline | Agentic |
+|---|---:|---:|
+| Reference match (lexical proxy) | 58.33% | **83.33%** |
+| Final-context document recall | 86.46% | **100.00%** |
+| Final-context document precision | 26.55% | **93.23%** |
+| Correct abstention (unanswerable) | 6/6 | 6/6 |
+| Mean workflow latency (warm) | 2.89 s | 3.93 s |
+| Technical errors | 0/54 | 0/54 |
+
+The agentic workflow improved reference match by **25 percentage points** at an average additional workflow latency of 1.04 s. These results concern this synthetic benchmark, not a guarantee of production accuracy. Document-level recall does not guarantee that the required passage is present. The reported latency excludes model warmup and HTTP/API validation.
+
+See [V3 architecture, evaluation and limitations](docs/V3.md) for the full protocol, development comparisons, category breakdown and failure analysis.
 
 ## Data Sovereignty and Current Limitations
 
@@ -187,7 +202,7 @@ Document processing, embeddings, vector storage and LLM inference run locally. I
 
 Current limitations include non-transactional ingestion, intermittent cold-start and model-switching errors, and the absence of production-level security hardening.
 
-Full clean-environment reproducibility, network traffic auditing and quantitative evaluation remain to be completed.
+Full clean-environment reproducibility, network traffic auditing and broader real-world validation remain to be completed. V3 quantitative evaluation is limited to the documented synthetic industrial split.
 
 ## Roadmap
 
@@ -196,7 +211,7 @@ Full clean-environment reproducibility, network traffic auditing and quantitativ
 | V0 | Dense RAG and modular full-stack baseline | Implemented |
 | V1 | Hybrid retrieval, BM25, RRF and document lifecycle | Implemented |
 | V2 | Retrieval and generation evaluation | Implemented |
-| V3 | Agentic orchestration with LangGraph | Implemented |
+| V3 | Agentic orchestration with LangGraph | Implemented and evaluated |
 | V4 | LLMOps, Langfuse and model comparison | Planned |
 | V5 | Robustness, security, testing and industrialization | Planned |
 | V6 | Business profiles, benchmarks and final consolidation | Planned |
