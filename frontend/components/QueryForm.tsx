@@ -1,10 +1,12 @@
 // FR : Formulaire contrôlé ; empêche les soumissions pendant une requête.
 // EN : Controlled form; prevents submission during a request.
 import type { FormEvent } from "react";
-import type { RetrievalMode } from "../types/rag";
+import type { RetrievalMode, Workflow, ThinkingMode } from "../types/rag";
 
 type Props = {
   collections: string[]; models: string[]; collection: string; model: string;
+  thinking: ThinkingMode; thinkingOptions: boolean[]; onThinkingChange: (value: ThinkingMode) => void;
+  workflow: Workflow; onWorkflowChange: (value: Workflow) => void;
   mode: RetrievalMode; onModeChange: (value: RetrievalMode) => void;
   question: string; loading: boolean; initializing: boolean;
   onCollectionChange: (value: string) => void; onModelChange: (value: string) => void;
@@ -34,6 +36,18 @@ export default function QueryForm(p: Props) {
         </select>
       </label>
     </div>
+    <label htmlFor="thinking">Thinking
+      <select id="thinking" value={p.thinking} onChange={e => p.onThinkingChange(e.target.value as ThinkingMode)} disabled={busy || !p.thinkingOptions.length}>
+        <option value="auto">Auto (model default)</option>
+        {p.thinkingOptions.includes(true) && <option value="on">On</option>}
+        {p.thinkingOptions.includes(false) && <option value="off">Off</option>}
+      </select>
+    </label>
+    <label htmlFor="workflow">Workflow
+      <select id="workflow" value={p.workflow} onChange={e => p.onWorkflowChange(e.target.value as Workflow)} disabled={busy}>
+        <option value="agentic">Agentic (LangGraph)</option><option value="baseline">Baseline</option>
+      </select>
+    </label>
     <label htmlFor="mode">Retrieval mode
       <select id="mode" value={p.mode} onChange={e => p.onModeChange(e.target.value as RetrievalMode)} disabled={busy}>
         <option value="hybrid">Hybrid (RRF)</option><option value="dense">Dense (cosine)</option><option value="bm25">Lexical (BM25)</option>

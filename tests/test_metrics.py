@@ -28,3 +28,12 @@ def test_answer_and_citations():
 def test_dataset_splits(split, count):
     paths = [ROOT_DIR / "evals" / p for p in ("dataset.jsonl", "industrial_v2.jsonl")]
     assert len(load_questions(paths, split)) == count
+
+
+def test_equivalent_units_and_abstention_variants():
+    assert answer_metrics("1.55 deg C", "1.55 °C [1]", ["a"], ["a"])["reference_match"] == 1
+    assert answer_metrics("1.55 deg C", "11.55 °C [1]", ["a"], ["a"])["reference_match"] == 0
+    assert answer_metrics("1.55 deg C", "1.55 °F [1]", ["a"], ["a"])["reference_match"] == 0
+    for answer in ["Insufficient evidence", "Answer: Insufficient evidence.", "INSUFFICIENT EVIDENCE!"]:
+        assert answer_metrics(None, answer, [], [])["correct_abstention"] == 1
+    assert answer_metrics(None, "The value is 4.5 [1]. Insufficient evidence for the rest.", [], [])["abstained"] == 0

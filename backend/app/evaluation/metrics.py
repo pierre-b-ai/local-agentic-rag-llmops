@@ -5,6 +5,7 @@ import math
 import re
 import unicodedata
 from pathlib import PurePosixPath
+from ..answer_status import is_abstention
 
 
 def document_key(path: str) -> str:
@@ -31,7 +32,11 @@ def retrieval_metrics(expected: list[str], retrieved: list[str]) -> dict:
 
 
 def normalize(text: str) -> str:
-    return " ".join(unicodedata.normalize("NFKC", text).casefold().split())
+    text = unicodedata.normalize("NFKC", text).casefold()
+    # FR : Notations équivalentes de température, sans modifier la valeur numérique.
+    # EN : Equivalent temperature notation without changing numeric values.
+    text = re.sub(r"(?<=\d)\s*(?:°\s*|deg\.?\s+|degrees?\s+)([cf])\b", r" deg \1", text)
+    return " ".join(text.split())
 
 
 def answer_metrics(expected: str | None, answer: str, expected_docs: list[str],
@@ -43,7 +48,7 @@ def answer_metrics(expected: str | None, answer: str, expected_docs: list[str],
     valid = {n for n in refs if 1 <= n <= len(retrieved)}
     cited = [retrieved[n - 1] for n in valid]
     if abstained is None:
-        abstained = normalize(answer) == "insufficient evidence."
+        abstained = is_abstention(answer)
     result = {"abstained": float(abstained),
               "citation_validity": len(valid) / len(refs) if refs else 0.0}
     if expected is None:

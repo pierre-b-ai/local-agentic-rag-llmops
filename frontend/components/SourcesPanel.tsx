@@ -3,8 +3,8 @@
 import type { Source, RetrievalMode } from "../types/rag";
 export default function SourcesPanel({ sources, mode }: { sources: Source[]; mode: RetrievalMode }) {
   return <section className="sources" aria-labelledby="sources-title">
-    <h2 id="sources-title">Retrieved sources ({sources.length})</h2>
-    <p className="muted">Retrieved passages, not necessarily cited by the model. Scores: {mode === "hybrid" ? "RRF" : mode === "bm25" ? "BM25" : "cosine similarity"} (not confidence probabilities).</p>
+    <h2 id="sources-title">Context sources ({sources.length})</h2>
+    <p className="muted">Passages supplied to generation, not necessarily cited by the model. Scores: {mode === "hybrid" ? "RRF" : mode === "bm25" ? "BM25" : "cosine similarity"} (not confidence probabilities).</p>
     {sources.map(source => {
       const metadata = source.payload?.metadata;
       const name = metadata?.source?.split(/[\\/]/).pop() || "Unknown source";
